@@ -1,0 +1,62 @@
+{
+    "contract_name": "MetroMart Orders Data Contract",
+    "contract_version": "1.0",
+    "total_records": 8,
+    "valid_records": 4,
+    "rejected_records": 4,
+    "validation_status": "COMPLETED_WITH_REJECTIONS",
+    "rejected_details": [
+        {
+            "row_number": 5,
+            "record": {
+                "order_id": "ORD004",
+                "customer_id": "CUST004",
+                "amount": "-200.00",
+                "city": "Bangalore",
+                "order_date": "2026-12-28"
+            },
+            "errors": [
+                "amount is below minimum"
+            ]
+        },
+        {
+            "row_number": 6,
+            "record": {
+                "order_id": "",
+                "customer_id": "CUST005",
+                "amount": "600.00",
+                "city": "Chennai",
+                "order_date": "2026-12-28"
+            },
+            "errors": [
+                "order_id is required"
+            ]
+        },
+        {
+            "row_number": 7,
+            "record": {
+                "order_id": "ORD006",
+                "customer_id": "CUST006",
+                "amount": "abc",
+                "city": "Bangalore",
+                "order_date": "2026-12-28"
+            },
+            "errors": [
+                "amount must be numeric"
+            ]
+        },
+        {
+            "row_number": 8,
+            "record": {
+                "order_id": "ORD007",
+                "customer_id": "CUST007",
+                "amount": "950.00",
+                "city": "",
+                "order_date": "2026-12-28"
+            },
+            "errors": [
+                "city is required"
+            ]
+        }
+    ]
+}

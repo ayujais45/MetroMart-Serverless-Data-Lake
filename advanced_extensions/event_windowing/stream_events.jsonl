@@ -1,0 +1,7 @@
+
+{"event_id":"EVT001","event_type":"order_placed","event_time":"2026-12-28T10:00:00Z","ingestion_time":"2026-12-28T10:00:02Z","payload":{"order_id":"O101","amount":500}}
+{"event_id":"EVT002","event_type":"payment_received","event_time":"2026-12-28T10:01:00Z","ingestion_time":"2026-12-28T10:01:03Z","payload":{"order_id":"O101","amount":500}}
+{"event_id":"EVT003","event_type":"order_placed","event_time":"2026-12-28T10:02:00Z","ingestion_time":"2026-12-28T10:02:01Z","payload":{"order_id":"O102","amount":300}}
+{"event_id":"EVT004","event_type":"payment_received","event_time":"2026-12-28T10:04:00Z","ingestion_time":"2026-12-28T10:04:02Z","payload":{"order_id":"O102","amount":300}}
+{"event_id":"EVT005","event_type":"order_placed","event_time":"2026-12-28T10:06:00Z","ingestion_time":"2026-12-28T10:06:01Z","payload":{"order_id":"O103","amount":700}}
+{"event_id":"EVT006","event_type":"payment_received","event_time":"2026-12-28T10:03:00Z","ingestion_time":"2026-12-28T10:08:00Z","payload":{"order_id":"O103","amount":250}}

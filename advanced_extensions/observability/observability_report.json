@@ -1,0 +1,21 @@
+{
+    "monitoring_timestamp": "2026-12-28T07:50:14.117873+00:00",
+    "total_runs": 3,
+    "successful_runs": 2,
+    "failed_runs": 1,
+    "success_rate_percent": 66.67,
+    "alerts_generated": 2,
+    "alerts": [
+        {
+            "run_id": "RUN-002",
+            "severity": "CRITICAL",
+            "message": "Streaming-Ingestion failed: Source connection timeout"
+        },
+        {
+            "run_id": "RUN-003",
+            "severity": "WARNING",
+            "message": "Data-Quality exceeded the duration threshold"
+        }
+    ],
+    "overall_status": "ALERT"
+}

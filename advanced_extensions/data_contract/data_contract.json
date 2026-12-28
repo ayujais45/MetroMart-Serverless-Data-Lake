@@ -1,0 +1,34 @@
+{
+    "contract_name": "MetroMart Orders Data Contract",
+    "version": "1.0",
+    "required_columns": [
+        "order_id",
+        "customer_id",
+        "amount",
+        "city",
+        "order_date"
+    ],
+    "field_rules": {
+        "order_id": {
+            "type": "string",
+            "required": true
+        },
+        "customer_id": {
+            "type": "string",
+            "required": true
+        },
+        "amount": {
+            "type": "number",
+            "required": true,
+            "minimum": 0
+        },
+        "city": {
+            "type": "string",
+            "required": true
+        },
+        "order_date": {
+            "type": "date",
+            "required": true
+        }
+    }
+}

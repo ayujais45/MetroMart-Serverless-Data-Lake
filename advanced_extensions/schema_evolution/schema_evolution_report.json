@@ -1,0 +1,30 @@
+{
+    "old_version": 1,
+    "new_version": 2,
+    "schema_comparison": {
+        "added_fields": [
+            "payment_method",
+            "sales_channel"
+        ],
+        "removed_fields": [],
+        "changed_types": [],
+        "backward_compatible": true
+    },
+    "original_record": {
+        "event_id": "EVT101",
+        "order_id": "ORD501",
+        "customer_id": "CUST201",
+        "amount": 1250.5,
+        "event_time": "2026-12-28T10:00:00Z"
+    },
+    "migrated_record": {
+        "event_id": "EVT101",
+        "order_id": "ORD501",
+        "customer_id": "CUST201",
+        "amount": 1250.5,
+        "event_time": "2026-12-28T10:00:00Z",
+        "payment_method": "UNKNOWN",
+        "sales_channel": "UNKNOWN"
+    },
+    "migration_status": "SUCCESS"
+}

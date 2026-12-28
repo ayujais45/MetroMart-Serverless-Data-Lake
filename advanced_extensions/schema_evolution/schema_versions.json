@@ -1,0 +1,40 @@
+{
+    "version_1": {
+        "schema_version": 1,
+        "description": "Original MetroMart order event schema",
+        "fields": {
+            "event_id": "string",
+            "order_id": "string",
+            "customer_id": "string",
+            "amount": "double",
+            "event_time": "timestamp"
+        },
+        "required_fields": [
+            "event_id",
+            "order_id",
+            "customer_id",
+            "amount",
+            "event_time"
+        ]
+    },
+    "version_2": {
+        "schema_version": 2,
+        "description": "Updated schema with payment and channel information",
+        "fields": {
+            "event_id": "string",
+            "order_id": "string",
+            "customer_id": "string",
+            "amount": "double",
+            "event_time": "timestamp",
+            "payment_method": "string",
+            "sales_channel": "string"
+        },
+        "required_fields": [
+            "event_id",
+            "order_id",
+            "customer_id",
+            "amount",
+            "event_time"
+        ]
+    }
+}

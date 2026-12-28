@@ -1,0 +1,15 @@
+{
+    "timestamp": "2026-12-28T07:52:01.148468+00:00",
+    "records_processed": 8,
+    "before_compaction": {
+        "file_count": 8,
+        "total_size_bytes": 527
+    },
+    "after_compaction": {
+        "file_count": 1,
+        "total_size_bytes": 289
+    },
+    "files_reduced_by": 7,
+    "file_count_reduction_percent": 87.5,
+    "data_preserved": true
+}

@@ -1,0 +1,11 @@
+{
+    "total_records": 12000,
+    "matching_bangalore_records": 5000,
+    "optimized_matching_records": 5000,
+    "csv_bytes_scanned_baseline": 477045,
+    "parquet_bangalore_partition_bytes": 2008,
+    "estimated_scan_reduction_percent": 99.58,
+    "partition_column": "city",
+    "format": "Parquet",
+    "result_match": true
+}

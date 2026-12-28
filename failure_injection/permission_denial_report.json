@@ -1,0 +1,34 @@
+{
+    "test_name": "Permission Denial Simulation",
+    "timestamp_utc": "2026-12-28T08:07:49.886299+00:00",
+    "total_tests": 3,
+    "denied_actions": 2,
+    "allowed_actions": 1,
+    "data_integrity_preserved": true,
+    "overall_status": "PASSED",
+    "results": [
+        {
+            "principal": "unauthorized_user",
+            "zone": "raw",
+            "action": "write",
+            "status": "DENIED",
+            "message": "Access denied: unauthorized_user cannot write raw",
+            "data_unchanged_on_denial": true
+        },
+        {
+            "principal": "analytics_reader",
+            "zone": "curated",
+            "action": "write",
+            "status": "DENIED",
+            "message": "Access denied: analytics_reader cannot write curated",
+            "data_unchanged_on_denial": true
+        },
+        {
+            "principal": "data_engineer",
+            "zone": "raw",
+            "action": "write",
+            "status": "ALLOWED",
+            "data_unchanged_on_denial": null
+        }
+    ]
+}

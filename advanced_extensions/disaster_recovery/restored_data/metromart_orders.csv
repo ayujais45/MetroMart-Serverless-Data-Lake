@@ -1,0 +1,5 @@
+order_id,customer_id,amount,city
+ORD001,CUST001,1200.50,Bangalore
+ORD002,CUST002,850.00,Chennai
+ORD003,CUST003,450.75,Hyderabad
+ORD004,CUST004,2000.00,Bangalore
